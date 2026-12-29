@@ -1,0 +1,46 @@
+INSERT INTO genres (name) VALUES ('Fantasy'), ('Classic'), ('Fiction'), ('Mystery');
+
+INSERT INTO books (title, author, year, genre_id) VALUES
+('The Hobbit', 'J. R. R. Tolkien', 1937, 1),
+('1984', 'George Orwell', 1949, 3),
+('Dune', 'Frank Herbert', 1965, 3),
+('Pride and Prejudice', 'Jane Austen', 1813, 2),
+('Jane Eyre', 'Charlotte Brontë', 1847, 2),
+('The Great Gatsby', 'F. Scott Fitzgerald', 1925, 2),
+('To Kill a Mockingbird', 'Harper Lee', 1960, 2),
+('Crime and Punishment', 'Fyodor Dostoevsky', 1866, 2),
+('The Brothers Karamazov', 'Fyodor Dostoevsky', 1880, 2),
+('The Little Prince', 'Antoine de Saint-Exupéry', 1943, 1),
+('The Picture of Dorian Gray', 'Oscar Wilde', 1890, 2),
+('Murder on the Orient Express', 'Agatha Christie', 1934, 4),
+('The Adventures of Sherlock Holmes', 'Arthur Conan Doyle', 1892, 4),
+('War and Peace', 'Leo Tolstoy', 1869, 2),
+('The Book Thief', 'Markus Zusak', 2005, 3),
+('The Call of the Wild', 'Jack London', 1903, 3),
+('Dracula', 'Bram Stoker', 1897, 2),
+('The Alchemist', 'Paulo Coelho', 1988, 3),
+('The Old Man and the Sea', 'Ernest Hemingway', 1952, 3),
+('The Chronicles of Narnia', 'C. S. Lewis', 1950, 1);
+
+-- Sample annotations (placeholder text, not real quotations)
+INSERT INTO marginalia (book_id, page, quote, note, tags) VALUES
+(1, 13, 'Sample passage from The Hobbit', 'Sample margin note 1', ARRAY['sample']),
+(2, 16, 'Sample passage from 1984', 'Sample margin note 2', ARRAY['sample']),
+(3, 19, 'Sample passage from Dune', 'Sample margin note 3', ARRAY['sample']),
+(4, 22, 'Sample passage from Pride and Prejudice', 'Sample margin note 4', ARRAY['sample']),
+(5, 25, 'Sample passage from Jane Eyre', 'Sample margin note 5', ARRAY['sample']),
+(6, 28, 'Sample passage from The Great Gatsby', 'Sample margin note 6', ARRAY['sample']),
+(7, 31, 'Sample passage from To Kill a Mockingbird', 'Sample margin note 7', ARRAY['sample']),
+(8, 34, 'Sample passage from Crime and Punishment', 'Sample margin note 8', ARRAY['sample']),
+(9, 37, 'Sample passage from The Brothers Karamazov', 'Sample margin note 9', ARRAY['sample']),
+(10, 40, 'Sample passage from The Little Prince', 'Sample margin note 10', ARRAY['sample']),
+(11, 43, 'Sample passage from The Picture of Dorian Gray', 'Sample margin note 11', ARRAY['sample']),
+(12, 46, 'Sample passage from Murder on the Orient Express', 'Sample margin note 12', ARRAY['sample']),
+(13, 49, 'Sample passage from The Adventures of Sherlock Holmes', 'Sample margin note 13', ARRAY['sample']),
+(14, 52, 'Sample passage from War and Peace', 'Sample margin note 14', ARRAY['sample']),
+(15, 55, 'Sample passage from The Book Thief', 'Sample margin note 15', ARRAY['sample']),
+(16, 58, 'Sample passage from The Call of the Wild', 'Sample margin note 16', ARRAY['sample']),
+(17, 61, 'Sample passage from Dracula', 'Sample margin note 17', ARRAY['sample']),
+(18, 64, 'Sample passage from The Alchemist', 'Sample margin note 18', ARRAY['sample']),
+(19, 67, 'Sample passage from The Old Man and the Sea', 'Sample margin note 19', ARRAY['sample']),
+(20, 70, 'Sample passage from The Chronicles of Narnia', 'Sample margin note 20', ARRAY['sample']);

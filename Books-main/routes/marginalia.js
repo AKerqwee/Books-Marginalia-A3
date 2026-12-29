@@ -1,0 +1,10 @@
+import express from 'express';
+import * as api from '../controllers/marginalia.js';
+import { failure } from '../middleware/errors.js';
+import { validateBody, validateQuery } from '../middleware/validate.js';
+const router=express.Router();
+router.param('id', (req,res,next,id)=>/^[1-9]\d{0,14}$/.test(id) ? next() : next(failure(400,'ID must be a positive number')));
+router.get('/',validateQuery,api.list).post('/',validateBody,api.create);
+router.get('/:id',api.detail).put('/:id',validateBody,api.update).patch('/:id',validateBody,api.update).delete('/:id',api.remove);
+router.all('/{*splat}', (req,res,next)=>next(failure(405,'Method not allowed')));
+export default router;
